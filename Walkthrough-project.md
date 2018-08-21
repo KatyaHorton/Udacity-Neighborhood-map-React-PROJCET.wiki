@@ -35,9 +35,11 @@
 
 ## 3. Choose a place, get its latlng using googlemapsapi geocode api
 
+- request
+
 ```https://maps.googleapis.com/maps/api/geocode/json?address=Greenwich,London&language=en&KEY=AIzaSyBsv_FaIbW-FpKo2UwUza6KWJZPNTqeGGA```
 
-**Results**
+- results
 
 ```
 {
@@ -100,3 +102,54 @@
    "status" : "OK"
 }
 ```
+
+- take location lat long
+```
+    "geometry" : {
+            "location" : {
+               "lat" : 51.48257659999999,
+               "lng" : -0.0076589
+            }
+```
+
+## 4. How to use Foursquare to get list of data about locations
+
+- construct the locations array.
+- https://developer.foursquare.com/docs/api/venues/search
+- ```https://api.foursquare.com/v2/venues/search?ll=51.48257659999999,-0.0076589&radius=10000&intent=browse&query=pubs&client_id=2EIUKRSH1HE350VDDFQC122U51WVYKGN3VHHAMKQ4X4LI0KB&client_secret=TVM0XXYWKQYSB5UUV1GEUHGHETIDUU1DYPG4ITSQHOST5PGU&v=20180708```
+
+- clear view: 
+
+```
+https://api.foursquare.com/v2/venues/search?
+ll=51.48257659999999,-0.0076589
+&radius=10000
+&intent=browse
+&query=pubs
+&client_id=2EIUKRSH1HE350VDDFQC122U51WVYKGN3VHHAMKQ4X4LI0KB
+&client_secret=TVM0XXYWKQYSB5UUV1GEUHGHETIDUU1DYPG4ITSQHOST5PGU
+// the date you created your project
+&v=20180820
+```
+
+- we are using this URL to get locations array for markers:
+1)  to be displayed in our map and 
+2) shown on our list view
+
+- description of the [Parameters of Foursquare search](https://developer.foursquare.com/docs/api/venues/search)
+
+
+## At this stage we got: 
+
+- google Maps API Key
+- Foursquare API keys and IDs
+- we got LL values for an address whatever city we choose 
+- we used this lat lng value to construct our search URL to get the locations array which is our first target
+
+
+
+
+
+
+
+
