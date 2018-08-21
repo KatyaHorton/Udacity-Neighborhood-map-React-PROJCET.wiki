@@ -114,18 +114,81 @@
 
 ## 4. How to use Foursquare to get list of data about locations
 
+- **request**
+
 - construct the locations array.
 - https://developer.foursquare.com/docs/api/venues/search
-- ```https://api.foursquare.com/v2/venues/search?ll=51.48257659999999,-0.0076589&radius=10000&intent=browse&query=pubs&client_id=2EIUKRSH1HE350VDDFQC122U51WVYKGN3VHHAMKQ4X4LI0KB&client_secret=TVM0XXYWKQYSB5UUV1GEUHGHETIDUU1DYPG4ITSQHOST5PGU&v=20180708```
+- ```https://api.foursquare.com/v2/venues/search?ll=51.48257659999999,-0.0076589&radius=10000&intent=browse&query=pub&client_id=2EIUKRSH1HE350VDDFQC122U51WVYKGN3VHHAMKQ4X4LI0KB&client_secret=TVM0XXYWKQYSB5UUV1GEUHGHETIDUU1DYPG4ITSQHOST5PGU&v=20180708```
+
+- **response**
+
+```
+{
+"meta": {
+"code": 200,
+"requestId": "5b7bf258f594df740f7af6b3"
+},
+"response": {
+"venues": [
+  {
+"id": "4b70bbc1f964a520152c2de3",
+"name": "Swan & Mitre (Original Pub Company)",
+"location": {
+"address": "260-262 High St",
+"lat": 51.40719722256824,
+"lng": 0.011589783206757515,
+"labeledLatLngs": [
+  {
+"label": "display",
+"lat": 51.40719722256824,
+"lng": 0.011589783206757515
+}
+],
+"distance": 1135,
+"postalCode": "BR1 1PG",
+"cc": "GB",
+"city": "Bromley",
+"state": "Greater London",
+"country": "United Kingdom",
+"formattedAddress": [
+  "260-262 High St",
+  "Bromley",
+  "Greater London",
+  "BR1 1PG",
+  "United Kingdom"
+],
+},
+"categories": [
+  {
+"id": "4bf58dd8d48988d11b941735",
+"name": "Pub",
+"pluralName": "Pubs",
+"shortName": "Pub",
+"icon": {
+"prefix": "https://ss3.4sqi.net/img/categories_v2/nightlife/pub_",
+"suffix": ".png"
+},
+"primary": true
+}
+],
+"referralId": "v-1534849624",
+"hasPerk": false
+}
+
+ETC
+```
+
+(we have an array of locations)
 
 - clear view: 
 
 ```
 https://api.foursquare.com/v2/venues/search?
-ll=51.48257659999999,-0.0076589
+ll=51.4,0
 &radius=10000
 &intent=browse
-&query=pubs
+// not PLURAL! 
+&query=pub 
 &client_id=2EIUKRSH1HE350VDDFQC122U51WVYKGN3VHHAMKQ4X4LI0KB
 &client_secret=TVM0XXYWKQYSB5UUV1GEUHGHETIDUU1DYPG4ITSQHOST5PGU
 // the date you created your project
@@ -147,8 +210,23 @@ ll=51.48257659999999,-0.0076589
 - we used this lat lng value to construct our search URL to get the locations array which is our first target
 
 
+## 5. ARC extension. Visually see: The Data response.
+
+**Active Restful Client**
+
+[TEST RESPONSE FROM SERVER WITHOUT](
+https://chrome.google.com/webstore/detail/advanced- rest-client/hgmloofddffdnphfgcellkdfbfbjeloo)
+
+Opens in a separate window.
 
 
+## Choose which map component you are going to use 
+
+• Simple google maps Api as we studied in the lessons
+• or google-maps-react
+• or react-google maps
+
+[react-google maps] (https://medium.com/@yelstin.fernandes/render-a-map- component-using-react-google-maps-5f7fb3e418bb)
 
 
 
