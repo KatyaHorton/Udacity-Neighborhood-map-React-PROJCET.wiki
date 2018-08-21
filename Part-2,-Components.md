@@ -36,7 +36,45 @@
 
 ### **[props-to-parent-component-in-react-js](https://stackoverflow.com/questions/22639534/pass)**
 
-**Time 1:53:30 - [YouTube video by Eman Zaghlul](https://www.youtube.com/watch?v=Uw5Ij56RhME&t=5s)** - comments on the prosses
+**Time 1:53:30 - [YouTube video by Eman Zaghlul](https://www.youtube.com/watch?v=Uw5Ij56RhME&t=5s)** - comments on the process: 
+
+- we have a child
+
+- we have a parent 
+
+- the parent defines a ```handleChildClickEvent``` => do what ever needed when child is clicked
+
+- ```handleChildClickEvent``` is expected to have an event argument
+
+- reading the event values => manipulate the state of the application => do it in the ```handleChildClickEvent```
+
+- parent in the render function returns the child element, and at the onClick props it passes to the child ```handleChildClickEvent```
+
+
+# TO OUR CASE: 
+
+- parent: ```App.js``` file
+- child: ```Map.js``` file (and more 'kids' of Map or List components)
+- ```onMarkerClick``` happens inside a child (Map), and we need to change the application state based on ```onMarkerClick``` event 
+- we pass parameters to the even in child and it will be seen in the handleChildClick method =>
+- it will set the state of the app to what ever value 
+- it will make the app render - refresh the UI and change what ever state: 
+1) centre of the map
+2) zoom value
+3) selected item index
+4) ETC
+
+**PASSING EVENTS FROM CHILD TO PARENT IN ORDER TO EXECUTE SMTH**
+
+# POINT OF REACT - SINGLE POINT OF ACTION! 
+
+=
+
+# APP.JS is responsible for managing the whole application state!
+
+Meaning all markers - they all go to the same method in the App.js -  ```handleChildClickEvent``` 
+
+
 
 ------
 
