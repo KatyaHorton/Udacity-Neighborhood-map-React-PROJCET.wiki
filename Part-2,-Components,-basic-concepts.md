@@ -153,11 +153,19 @@ setState({
     })
   }
 
-//when the infowindow is closed reset the map centre  
-
+//when the infowindow is closed reset the map centre  to the default init value and same the zoom
 
 //we want  both of the components to refer to the same function inside of an App.js
-  <ListItems />
-  <Map />
+  <ListItems     
+    
+// onMarkerClick replaced by onKeyPressed
+    onKeyPressed = this.handleMarkerClickEvent
+    locationsArray = { // locations or venue array that we get from foursquare } 
+   />
+
+  <Map 
+    onMarkerClick = this.handleMarkerClickEvent
+    locationsArray = { // locations or venue array that we get from foursquare } 
+  />
 <App/>
 ```
