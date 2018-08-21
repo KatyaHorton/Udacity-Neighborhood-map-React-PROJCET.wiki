@@ -135,9 +135,29 @@ setState({
 
 ```Javascript
 <App>
+
+  state = {
+    locationsArray = [],
+    selectedMarkerIndex: 0,
+// set map centre to the default lat-lng for your application
+    center: {}, 
+    zoom: {}
+  }
+
+//define a function to change the states of the application 
+
+  handleMarkerClickEvent = (event, latlng, index) => {
+    this.setState({
+      selectedMarkerIndex = index,
+      center = latlng // the clicked or selected marker latlng 
+    })
+  }
+
+//when the infowindow is closed reset the map centre  
+
+
 //we want  both of the components to refer to the same function inside of an App.js
   <ListItems />
   <Map />
-
 <App/>
 ```
