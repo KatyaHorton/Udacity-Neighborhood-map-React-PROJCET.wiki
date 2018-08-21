@@ -33,5 +33,10 @@
 • Refer to project 7
 
 • [props-to-parent-component-in-react-js](https://stackoverflow.com/questions/22639534/pass)
+
+
+# Tips: 
+
+1. Relate actions **ListView Item key press event** and **Marker click event** - both of them do the same action! 
  
 
