@@ -102,9 +102,42 @@ state = {
  zoom 
  value
 // selectedMarkerIndex = index of the item in the locations list 
-// that is the key between theMarkerClickEvent and itemClickEvent
+// that is the key between theMarkerClickEvent and itemClickEvent (onItemKetPress)
  selectedMarkerIndex
 }
 ```
 
 - marker and list items - have the same corresponding index value 
+
+
+- if marker ('''markerClickEvent''') or item ('''itemClickEvent``) are press: 
+
+a) they should update 
+
+b) trigger 
+```Javascript
+// that will re-render the whole app
+setState({
+  selectedMarkerIndex = newValue
+})
+```
+
+- inside ```App.js``` define a centralised ```handleMarkerClickEvent``` method, responsible for: 
+a) updating the state (```setState```) to what ever value the selected:
+
+```Javascript
+setState({
+  selectedMarkerIndex = newValue
+})
+```
+
+---------
+
+```Javascript
+<App>
+//we want  both of the components to refer to the same function inside of an App.js
+  <ListItems />
+  <Map />
+
+<App/>
+```
