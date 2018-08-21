@@ -220,7 +220,7 @@ https://chrome.google.com/webstore/detail/advanced- rest-client/hgmloofddffdnphf
 Opens in a separate window.
 
 
-## Choose which map component you are going to use 
+## 6. Choose which map component you are going to use 
 
 • Simple google maps Api as we studied in the lessons
 • or google-maps-react
@@ -231,5 +231,30 @@ Opens in a separate window.
 [react-google maps] (https://medium.com/@yelstin.fernandes/render-a-map- component-using-react-google-maps-5f7fb3e418bb)
 
 
+## What is done:
 
+- we build a simple app that renders react-google-maps component
+
+## 7. Basic components structure:
+• CompositeGoogleMap.js,
+
+• Footer,
+
+• Header,
+
+• ImageViewer,
+
+• InfoWindowContent,
+
+• Location.js,
+
+• Map.js,
+
+• SearchPlaces,
+
+• App.js
+
+• MapsDataAPI
+
+ 
 
