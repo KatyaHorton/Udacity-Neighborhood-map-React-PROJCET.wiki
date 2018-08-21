@@ -1,1 +1,6 @@
-**1.** Create a component to fetch data from Foursquare API
+## General notes: 
+
+- if you have issues with API keys, wright it to the reviewer in the notes and ask him to put in his API key.
+
+**1.** 
+
