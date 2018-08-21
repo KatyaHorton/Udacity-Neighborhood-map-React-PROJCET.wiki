@@ -226,6 +226,8 @@ Opens in a separate window.
 • or google-maps-react
 • or react-google maps
 
+## ! Create new folder (you will be creating an application there)
+
 [react-google maps] (https://medium.com/@yelstin.fernandes/render-a-map- component-using-react-google-maps-5f7fb3e418bb)
 
 
