@@ -1,0 +1,1 @@
+**1.** Create a component to fetch data from Foursquare API
