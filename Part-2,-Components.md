@@ -1,4 +1,5 @@
-## 1. Basic components structure:
+## 1. Basic components structure (example):
+
 • CompositeGoogleMap.js,
 
 • Footer,
@@ -19,5 +20,18 @@
 
 • MapsDataAPI
 
+
+## 2. basics react concept behind App life cycle in react
+• Discuss simple app
+
+• Pass props from parent to child
+
+• And on click event pass parameters from child to parent
+
+• There should be single point of Action inside App.js – the top parent
+
+• Refer to project 7
+
+• [props-to-parent-component-in-react-js](https://stackoverflow.com/questions/22639534/pass)
  
 
