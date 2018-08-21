@@ -32,11 +32,17 @@
 
 • Refer to project 7
 
-• [props-to-parent-component-in-react-js](https://stackoverflow.com/questions/22639534/pass)
+## DETAILED AND GOOD EXPLANATION FOR ONCLICK EVENTS IN REACT:
 
+### **[props-to-parent-component-in-react-js](https://stackoverflow.com/questions/22639534/pass)**
+
+------
 
 # Tips: 
 
 1. Relate actions **ListView Item key press event** and **Marker click event** - both of them do the same action! 
  
+2. Event **happens in the Child component**, but wants to do **action in the whole application** (change the state in the whole application).
+
+3. Click event has to be related 
 
