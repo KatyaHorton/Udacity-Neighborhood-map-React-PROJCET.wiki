@@ -138,7 +138,7 @@ setState({
 
   state = {
     locationsArray = [],
-    selectedMarkerIndex: 0,
+    selectedMarkerIndex: -1,
 // set map centre to the default lat-lng for your application
     center: {}, 
     zoom: {}
@@ -151,6 +151,16 @@ setState({
       selectedMarkerIndex = index,
       center = latlng // the clicked or selected marker latlng 
     })
+  }
+
+  handleMarkerCloseEvent = (event) => {
+// reset the state value to default
+   this.setState({
+    locationsArray = [],
+    selectedMarkerIndex: -1,
+    center: // defaultMapCenter, 
+    zoom: //defaultMapZoom
+})
   }
 
 //when the infowindow is closed reset the map centre  to the default init value and same the zoom
@@ -169,3 +179,32 @@ setState({
   />
 <App/>
 ```
+
+
+------------
+
+Composite Map using React
+
+
+```Javascript
+  <Map>
+//the marker click will be done from inside the CompositeMapUsingReact
+    <CompositeMAPUsingReact 
+      onMarkerClick = this.props.onMarkerClick
+    />
+  </Map>
+```
+
+
+
+# RECAP: 
+
+- we passed event handles from App.ja => Map.js => CompositMAPComponent.js
+
+- when the marker click event fiers inside the CompositMAPComponent.js  =>
+
+- it will execute the handleMarkerClickEvent inside App.js =>
+
+- resets the application states => 
+
+- renders UI
