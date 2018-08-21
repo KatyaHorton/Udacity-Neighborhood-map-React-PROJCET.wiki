@@ -235,26 +235,3 @@ Opens in a separate window.
 
 - we build a simple app that renders react-google-maps component
 
-## 7. Basic components structure:
-• CompositeGoogleMap.js,
-
-• Footer,
-
-• Header,
-
-• ImageViewer,
-
-• InfoWindowContent,
-
-• Location.js,
-
-• Map.js,
-
-• SearchPlaces,
-
-• App.js
-
-• MapsDataAPI
-
- 
-
