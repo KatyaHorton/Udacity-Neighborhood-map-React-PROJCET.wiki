@@ -84,5 +84,27 @@ Meaning all markers - they all go to the same method in the App.js -  ```handleC
  
 2. Event **happens in the Child component**, but wants to do **action in the whole application** (change the state in the whole application).
 
-3. Click event has to be related 
+3. Click evena has to be related 
 
+------
+
+## Diagram example PARENT-CHILDREN RELATIONS
+
+### Notes:
+
+- if both of the children manipulate the same value the result will be the same
+
+- state of the application **might be**:
+
+```Javascript
+state = {
+ center 
+ zoom 
+ value
+// selectedMarkerIndex = index of the item in the locations list 
+// that is the key between theMarkerClickEvent and itemClickEvent
+ selectedMarkerIndex
+}
+```
+
+- marker and list items - have the same corresponding index value 
