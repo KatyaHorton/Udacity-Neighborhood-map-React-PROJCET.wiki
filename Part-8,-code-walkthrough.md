@@ -4,3 +4,5 @@
 
 **1.** 
 
+Google and Foursquare APIs are created
+
