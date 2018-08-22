@@ -80,37 +80,39 @@ Update (create) **MapContainer.js** file:
 import React, { Component } from 'react';
 //imports ‘withGoogleMap’ (a Higher Order Component)
 //‘GoogleMap’ (which is going to take in map props)
-import { withGoogleMap, GoogleMap, Marker } from 'react-google-maps';
+import { withScriptjs, withGoogleMap, GoogleMap } from 'react-google-maps';
+import MarkersContainer from './MarkersContainer'
 
-class MapContainer extends Component  {
 
+const MapContainer = withScriptjs(withGoogleMap((props) =>{
 
-   render() {  
-//creating a constant that uses both 'withGoogleMap' and 'GoogleMap'
-   const Map = withGoogleMap(props => (
-	   
-	   <GoogleMap
-        defaultCenter = { this.props.defaultCenter }
-        defaultZoom = { this.props.defaultZoom }
-	    locations= {this.props.locations}
-      >   
-	   
-	   </GoogleMap>
-	  
-   ));
-// return the const we just created in a div that takes in props of ‘containerElement’ and ‘mapElement’   
-   return(	
-      <div>
-        <Map
-          containerElement={ <div style={{ height: `500px`, width: `500px` }} /> }
-          mapElement={ <div style={{ height: `100%` }} /> }
-        />
-      </div>
-   );
-   }
-}; 
+let defaultCenter = props.defaultCenter;
+let defaultZoom = props.defaultZoom;
+	
+const markers = props.locations.map( location => 
+									<MarkersContainer
+									location = {{ lat: location.location.lat, lng: location.location.lng }}
+									key={location.id}
+									name = {location.name}
+												  />
+)	
+
+	return (
+		<GoogleMap
+			defaultZoom={ defaultZoom }
+       		defaultCenter = { defaultCenter }
+		>
+		{ markers }
+		</GoogleMap>
+		
+	)
+	
+})
+)
 
 export default MapContainer;
 ```
+
+
 
  
