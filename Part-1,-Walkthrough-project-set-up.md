@@ -214,8 +214,7 @@ ll=51.4,0
 
 **Active Restful Client**
 
-[TEST RESPONSE FROM SERVER WITHOUT](
-https://chrome.google.com/webstore/detail/advanced- rest-client/hgmloofddffdnphfgcellkdfbfbjeloo)
+[TEST RESPONSE FROM SERVER WITHOUT](https://chrome.google.com/webstore/detail/advanced-rest-client/hgmloofddffdnphfgcellkdfbfbjeloo)
 
 Opens in a separate window.
 
@@ -228,7 +227,7 @@ Opens in a separate window.
 
 ## ! Create new folder (you will be creating an application there)
 
-[react-google maps] (https://medium.com/@yelstin.fernandes/render-a-map- component-using-react-google-maps-5f7fb3e418bb)
+[react-google maps](https://medium.com/@yelstin.fernandes/render-a-map-component-using-react-google-maps-5f7fb3e418bb)
 
 
 ## What is done:
